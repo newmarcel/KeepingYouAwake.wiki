@@ -1,5 +1,3 @@
-## ROADMAP ##
-
 This is a basic outline for upcoming features. Expect changes.
 
 ### v1.2 ###
