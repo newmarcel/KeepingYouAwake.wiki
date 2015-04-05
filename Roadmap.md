@@ -4,16 +4,15 @@ This is a basic outline for upcoming features. Expect changes.
 - [Sparkle](http://sparkle-project.org) support for automatic updates
 - Activation timer feature (e.g. _"activate for 4 hours"_)
 - A hidden feature preview of Notification Center support
+- Scripting through URI schemes
 
-### v1.3 ###
+### v1.x ###
 - Icon Themes:
     - use your own menu bar icons
     - a simple JSON-based description format for icons
 - Preferences window:
     - configure the default activation duration on app start and menu bar icon click
     - UI for theme switching
-
-### v1.x ###
 - Login Helper:
     - Replace the *crashy* "Start at Login" action with a proper login helper app
 - Global customizable activation hotkeys
