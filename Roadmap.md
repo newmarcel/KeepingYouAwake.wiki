@@ -7,6 +7,7 @@ This is a basic outline for upcoming features. Expect changes.
 - Scripting through URI schemes
 
 ### v1.x ###
+- Localisations
 - Icon Themes:
     - use your own menu bar icons
     - a simple JSON-based description format for icons
