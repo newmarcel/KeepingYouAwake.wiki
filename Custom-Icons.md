@@ -6,4 +6,6 @@ Just place four images named `ActiveIcon.png`, `ActiveIcon@2x.png`, `InactiveIco
 
 ### Alternative Icons
 
-- TODO
+- Feel free to add your custom icon sets here, see the example entry below for reference. GitHub links are preferred.
+
+- *Example Entry:* **[Default Icons](https://github.com/newmarcel/KeepingYouAwake)** by [newmarcel](https://github.com/newmarcel)
