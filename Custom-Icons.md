@@ -8,4 +8,4 @@ Just place four images named `ActiveIcon.png`, `ActiveIcon@2x.png`, `InactiveIco
 
 - Feel free to add your custom icon sets here, see the example entry below for reference. GitHub links are preferred.
 
-- [10 iconsets with small changes close to the original](https://github.com/tiiiecherle/KeepingYouAwake_Icons) by [tiiiecherle](https://github.com/tiiiecherle)
+- [10 iconsets close to the original](https://github.com/tiiiecherle/KeepingYouAwake_Icons) by [tiiiecherle](https://github.com/tiiiecherle)
