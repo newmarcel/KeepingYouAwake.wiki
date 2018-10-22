@@ -11,4 +11,5 @@ Just place four images named `ActiveIcon.png`, `ActiveIcon@2x.png`, `InactiveIco
 - Feel free to add your custom icon sets here, see the example entry below for reference. GitHub links are preferred.
 
 - [10 iconsets](https://github.com/tiiiecherle/KeepingYouAwake_Icons) by [tiiiecherle](https://github.com/tiiiecherle)
-- [Icon with filled cup](https://github.com/ckesc/KeepingYouAwake_icon_fillCup/ by [CkEsc]
+- [Icon with filled cup](https://github.com/ckesc/KeepingYouAwake_icon_fillCup) by [CkEsc](https://github.com/ckesc)
+![Filled cup icon](https://raw.githubusercontent.com/ckesc/KeepingYouAwake_icon_fillCup/master/ActiveIcon%402x.png)
